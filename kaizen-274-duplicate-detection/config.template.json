@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "label": "my_leads",
+    "module_name": "Leads",
+    "record_id_field": "Record Id",
+    "csv_row_id_prefix": "r"
+  },
+  "field_roles": {
+    "name": {
+      "given": ["First Name"],
+      "family": ["Last Name"]
+    },
+    "email": ["Email"],
+    "phone": ["Phone", "Mobile"],
+    "company": ["Company"],
+    "website": ["Website"],
+    "address": {
+      "city": ["City"],
+      "state": ["State"],
+      "country": ["Country"]
+    }
+  },
+  "role_weights": {
+    "email": 30,
+    "phone": 30,
+    "name": 30,
+    "company": 3,
+    "website": 2,
+    "address": 5
+  },
+  "phone_region": {
+    "mode": "country_field",
+    "field_role": "address.country",
+    "country_to_region": {
+      "US": "US",
+      "USA": "US",
+      "United States": "US",
+      "United States of America": "US",
+      "IN": "IN",
+      "IND": "IN",
+      "India": "IN"
+    }
+  },
+  "fuzzy_matching": {
+    "enabled": true,
+    "threshold": 0.9,
+    "role_paths": ["name.full"]
+  }
+}

@@ -1,0 +1,2 @@
+pair_id,left_record_id,right_record_id,engine_classification,engine_score,human_decision,label_source,reviewer_comments,owner_override
+pair-result-synthetic-001,990000000000000101,990000000000000102,EXACT_DUPLICATE,100.0,DUPLICATE,local_review_ui,Synthetic mock evidence only,false

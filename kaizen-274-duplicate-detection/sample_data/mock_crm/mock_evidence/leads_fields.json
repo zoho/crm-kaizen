@@ -1,0 +1,19 @@
+{
+  "organisation_id": "440000000000001",
+  "module": "Leads",
+  "response": {
+    "status": "success",
+    "data": {
+      "fields": [
+        {
+          "api_name": "Title",
+          "data_type": "text",
+          "read_only": false,
+          "operation_type": {
+            "api_update": true
+          }
+        }
+      ]
+    }
+  }
+}

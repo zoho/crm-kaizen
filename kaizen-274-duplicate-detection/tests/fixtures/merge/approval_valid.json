@@ -1,0 +1,15 @@
+{
+  "approvals": [
+    {
+      "pair_id": "pair-synth-001",
+      "master_record_id": "9000000000000000002",
+      "child_record_ids": ["9000000000000000001"],
+      "master_module": "Leads",
+      "child_module": "Leads",
+      "replace_fields": ["Company"],
+      "approved": true,
+      "approved_by": "Synthetic Reviewer",
+      "approved_at": "2026-12-18T10:30:00+05:30"
+    }
+  ]
+}

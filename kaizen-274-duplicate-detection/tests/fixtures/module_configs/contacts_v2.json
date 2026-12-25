@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "module": {"api_name": "Contacts", "label": "synthetic_contacts", "record_id_field": "id"},
+  "roles": {
+    "name": {
+      "type": "person_name",
+      "weight": 25,
+      "given": ["First_Name"],
+      "family": ["Last_Name"],
+      "fuzzy": {"enabled": true, "threshold": 0.92, "parts": ["full"]}
+    },
+    "email": {"type": "email", "weight": 30, "fields": ["Email", "Secondary_Email"]},
+    "phone": {"type": "phone", "weight": 25, "fields": ["Phone", "Mobile"]},
+    "employer": {"type": "organisation_name", "weight": 10, "fields": ["Account_Name"]},
+    "customer_ref": {"type": "identifier", "weight": 10, "fields": ["Customer_Ref__c"]}
+  },
+  "phone_region": {"mode": "fixed", "region": "US"},
+  "thresholds": {"exact_score": 92, "probable_score": 75}
+}

@@ -1,0 +1,8 @@
+# End-user source distribution: application, documentation and config templates only.
+include README.md
+include MERGE_EXECUTION_RUNBOOK.md
+include REUSABLE_COMPONENTS_TECHNICAL_BRIEF.md
+include config.template.json
+include config.example.json
+prune tests
+prune sample_data

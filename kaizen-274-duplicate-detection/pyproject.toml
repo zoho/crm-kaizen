@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zoho-crm-dedupe"
+version = "0.1.0"
+description = "Read-only, source-independent CRM duplicate analysis engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "phonenumbers>=8.13",
+    "pycountry>=24.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+# Local human-review screen only; the matching engine itself needs no UI dependency.
+review = [
+    "streamlit>=1.40",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

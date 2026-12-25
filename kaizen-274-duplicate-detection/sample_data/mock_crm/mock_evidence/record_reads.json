@@ -1,0 +1,74 @@
+{
+  "records": {
+    "990000000000000101": {
+      "module": "Leads",
+      "response": {
+        "status": "success",
+        "data": {
+          "data": [
+            {
+              "id": "990000000000000101",
+              "First_Name": "Riley",
+              "Last_Name": "Sample",
+              "Email": "riley.sample@example.test",
+              "Phone": "+1 415 555 0133",
+              "Company": "Synthetic Works",
+              "Title": "Synthetic Analyst",
+              "Locked__s": false,
+              "$locked_for_me": false,
+              "$in_merge": false,
+              "$process_flow": false,
+              "$orchestration": false,
+              "$pathfinder": false,
+              "$approval_state": "approved",
+              "$approval": {
+                "approved": false
+              },
+              "$review_process": {},
+              "$review": null
+            }
+          ],
+          "info": {
+            "more_records": false
+          }
+        }
+      },
+      "organisation_id": "440000000000001"
+    },
+    "990000000000000102": {
+      "module": "Leads",
+      "response": {
+        "status": "success",
+        "data": {
+          "data": [
+            {
+              "id": "990000000000000102",
+              "First_Name": "Riley",
+              "Last_Name": "Sample",
+              "Email": "riley.sample@example.test",
+              "Phone": "+1 415 555 0133",
+              "Company": "Synthetic Works",
+              "Title": "Synthetic Analyst",
+              "Locked__s": false,
+              "$locked_for_me": false,
+              "$in_merge": false,
+              "$process_flow": false,
+              "$orchestration": false,
+              "$pathfinder": false,
+              "$approval_state": "approved",
+              "$approval": {
+                "approved": false
+              },
+              "$review_process": {},
+              "$review": null
+            }
+          ],
+          "info": {
+            "more_records": false
+          }
+        }
+      },
+      "organisation_id": "440000000000001"
+    }
+  }
+}

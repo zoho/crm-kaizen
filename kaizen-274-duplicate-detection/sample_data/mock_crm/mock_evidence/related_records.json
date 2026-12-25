@@ -1,0 +1,90 @@
+{
+  "organisation_id": "440000000000001",
+  "module": "Leads",
+  "records": {
+    "990000000000000101": {
+      "Notes": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Attachments": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Tasks": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Events": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Calls": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ]
+    },
+    "990000000000000102": {
+      "Notes": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Attachments": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Tasks": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Events": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ],
+      "Calls": [
+        {
+          "status": "success",
+          "data": {
+            "message": "Empty response received from API. Service - CRM, Tool - ZohoCRM_getRelatedRecords, With Status - 204."
+          }
+        }
+      ]
+    }
+  }
+}

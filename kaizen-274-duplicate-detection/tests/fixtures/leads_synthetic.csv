@@ -1,0 +1,21 @@
+First_Name,Last_Name,Company,Email,Phone,Mobile,Website,Street,City,State,Zip_Code,Country
+Ava,Johnson,Northstar Analytics,ava.johnson@northstar.example,+1 415-555-0101,4155550101,https://www.northstar.example,120 Market Street,San Francisco,California,94105,USA
+Ava,Johnson,Northstar Analytics Inc.,AVA.JOHNSON@NORTHSTAR.EXAMPLE,1-415-555-0101,(415) 555-0101,www.northstar.example,120 Market St.,San Francisco,CA,94105,United States
+Jonathan,Smith,BrightPath Systems,jon.smith@brightpath.example,415-555-0112,4155550112,https://brightpath.example,500 Howard Street,San Francisco,CA,94105,USA
+Jon,Smith,Bright Path System,jon.smith@brightpath.example,+1 415 555 0112,,brightpath.example,500 Howard St,San Francisco,California,94105,United States
+Priya,Sharma,Aster Digital,priya.sharma@asterdigital.example,+91 90000 22001,9000022001,https://asterdigital.example,22 Residency Road,Bengaluru,Karnataka,560025,India
+Priya,S.,Aster Digital Pvt Ltd,priya.s@asterdigital.example,9000022001,,www.asterdigital.example,22 Residency Rd,Bangalore,KA,560025,India
+David,Wilson,Cedar Grove Consulting,david.wilson@cedargrove.example,212-555-0188,,https://cedargrove.example,18 West 21st Street,New York,NY,10010,USA
+Dave,Wilson,Cedar Grove Consultants,,+1 (212) 555-0188,2125550188,cedargrove.example,18 W 21st St,New York,New York,10010,United States
+Michael,Brown,Redwood Manufacturing,michael.brown@redwoodmfg.example,312-555-0144,,https://redwoodmfg.example,400 Lake Street,Chicago,Illinois,60601,USA
+Michelle,Brown,Redwood Manufacturing,michelle.brown@redwoodmfg.example,312-555-0199,,https://redwoodmfg.example,400 Lake Street,Chicago,IL,60601,USA
+Elena,Garcia,Zylker Technologies,elena.garcia@zylker.example,415-555-0211,,https://zylker.example,90 First Street,San Francisco,CA,94105,USA
+Marco,Diaz,Zylker Technologies,marco.diaz@zylker.example,415-555-0212,,https://zylker.example,90 First Street,San Francisco,CA,94105,USA
+Noah,Williams,Contoso Labs,noah.williams@contoso.example,646-555-0108,,https://contoso.example,77 Broadway,New York,NY,10007,USA
+Noah,Williams,Contoso Laboratory,noah.williams@contoso.example,6465550108,,contoso.example,77 Broadway,New York,New York,10007,United States
+Meera,Nair,BluePeak Solutions,meera.nair@bluepeak.example,+91 90000 33002,9000033002,https://bluepeak.example,14 Mount Road,Chennai,Tamil Nadu,600002,India
+M.,Nair,Blue Peak Solution Pvt Ltd,,9000033002,+91-90000-33002,bluepeak.example,14 Mount Rd,Chennai,TN,600002,India
+Oliver,Taylor,Summit Financial Group,oliver.taylor@summitfinancial.example,617-555-0130,,https://summitfinancial.example,10 State Street,Boston,MA,02109,USA
+Olivia,Taylor,Summit Financial Partners,olivia.taylor@summitpartners.example,617-555-0139,,https://summitpartners.example,55 Summer Street,Boston,MA,02110,USA
+Liam,O'Connor,Harborview Logistics,liam.oconnor@harborview.example,(206) 555-0166,,https://harborview.example,700 Pike Street,Seattle,WA,98101,USA
+Liam,OConnor,Harborview Logistics LLC,liam.oconnor@harborview.example,+1-206-555-0166,2065550166,harborview.example,700 Pike St.,Seattle,Washington,98101,United States

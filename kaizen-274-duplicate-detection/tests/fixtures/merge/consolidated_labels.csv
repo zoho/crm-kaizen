@@ -1,0 +1,5 @@
+pair_id,left_record_id,right_record_id,engine_classification,engine_score,human_decision,label_source,reviewer_comments,owner_override
+pair-synth-001,9000000000000000001,9000000000000000002,EXACT_DUPLICATE,100.0,DUPLICATE,simulated_owner_instruction,synthetic duplicate pair,false
+pair-synth-002,9000000000000000003,9000000000000000004,PROBABLE_DUPLICATE,95.45,NOT_DUPLICATE,simulated_owner_instruction,synthetic owner override,true
+pair-synth-003,9000000000000000005,9000000000000000006,PROBABLE_DUPLICATE,96.0,INSUFFICIENT_INFORMATION,simulated_owner_instruction,synthetic insufficient evidence,false
+pair-synth-004,9000000000000000007,9000000000000000008,EXACT_DUPLICATE,99.0,DUPLICATE,owner_attested_bulk_confirmation,,false

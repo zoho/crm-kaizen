@@ -1,0 +1,2 @@
+pair_id,left_record_id,right_record_id,label_source,engine_classification,engine_score,master_record_id,child_record_id,replace_fields,approved,approved_by,approved_at,duplicate_confirmed,acknowledge_empty_child_fields
+pair-result-synthetic-001,990000000000000101,990000000000000102,local_review_ui,EXACT_DUPLICATE,100.0,,,Title,false,,,,

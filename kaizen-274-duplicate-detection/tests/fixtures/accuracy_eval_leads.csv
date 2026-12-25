@@ -1,0 +1,81 @@
+Lead_ID,First_Name,Last_Name,Company,Email,Phone,Mobile,Website,Street,City,State,Zip_Code,Country
+L001,Ava,Johnson,Northstar Analytics,ava.johnson@northstar.example,+1 415-555-0101,,https://www.northstar.example,120 Market Street,San Francisco,CA,94105,USA
+L002,Ava,Johnson,Northstar Analytics,ava.johnson@northstar.example,+1 415-555-0101,,https://www.northstar.example,120 Market Street,San Francisco,CA,94105,USA
+L003,Omar,Haddad,Cedar Logistics,omar.haddad@cedarlogistics.example,+1 312-555-0144,+1 312-555-0145,https://cedarlogistics.example,45 Wacker Drive,Chicago,IL,60601,USA
+L004,Omar,Haddad,Cedar Logistics,omar.haddad@cedarlogistics.example,+1 312-555-0144,+1 312-555-0145,https://cedarlogistics.example,45 Wacker Drive,Chicago,IL,60601,USA
+L005,Omar,Haddad,Cedar Logistics,omar.haddad@cedarlogistics.example,+1 312-555-0144,+1 312-555-0145,https://cedarlogistics.example,45 Wacker Drive,Chicago,IL,60601,USA
+L006,Daniel,Carter,Redwood Capital Inc.,Daniel.Carter@RedwoodCapital.example,(212) 555-0172,2125550172,https://www.redwoodcapital.example/,350 Fifth Avenue,New York,New York,10118,United States
+L007,Daniel,Carter,Redwood Capital,daniel.carter@redwoodcapital.example,+1 212-555-0172,,redwoodcapital.example,350 5th Ave,New York,NY,10118,US
+L008,José,Álvarez,Sol Energía LLC,jose.alvarez@solenergia.example,+1 305-555-0188,,https://www.solenergia.example,801 Brickell Avenue,Miami,FL,33131,USA
+L009,Jose,Alvarez,Sol Energia,JOSE.ALVAREZ@SOLENERGIA.EXAMPLE,305-555-0188,,solenergia.example,801 Brickell Ave,Miami,Florida,33131,United States
+L010,Sean,O'Brien,Harbor Freight Co,sean.obrien@harborfreightco.example,+1 617-555-0133,,harborfreightco.example,10 Atlantic Avenue,Boston,MA,02110,USA
+L011,Sean,OBrien,Harbor Freight Company,Sean.OBrien@HarborFreightCo.example,(617) 555-0133,,https://www.harborfreightco.example,10 Atlantic Ave.,Boston,Massachusetts,02110,United States
+L012,Priya,Sharma,Aster Digital,priya.sharma@asterdigital.example,+91 90000 22001,9000022001,https://asterdigital.example,22 Residency Road,Bengaluru,Karnataka,560025,India
+L013,Priya,Sharma,Aster Digital Pvt Ltd,Priya.Sharma@AsterDigital.example,9000022001,,www.asterdigital.example,22 Residency Rd,Bangalore,KA,560025,IN
+L014,Mary-Ann,Fischer,Lakeside Dental,maryann.fischer@lakesidedental.example,+1 216-555-0166,,lakesidedental.example,900 Euclid Avenue,Cleveland,OH,44115,USA
+L015,Mary Ann,Fischer,Lakeside Dental LLC,maryann.fischer@lakesidedental.example,216.555.0166,,https://lakesidedental.example,900 Euclid Ave,Cleveland,Ohio,44115,USA
+L016,  LUCY ,Nguyen ,Brightfield Schools,lucy.nguyen@brightfield.example,+1 206-555-0121,,brightfield.example,77 Pine Street,Seattle,WA,98101,USA
+L017,Lucy,Nguyen,Brightfield Schools,lucy.nguyen@brightfield.example,206-555-0121,,https://www.brightfield.example,77 Pine St,Seattle,WA,98101,USA
+L018,Jonathan,Smith,BrightPath Systems,jon.smith@brightpath.example,+1 415-555-0112,,https://brightpath.example,500 Howard Street,San Francisco,CA,94105,USA
+L019,Jon,Smith,Bright Path Systems,jon.smith@brightpath.example,415-555-0112,,brightpath.example,500 Howard St,San Francisco,CA,94105,USA
+L020,Emily,Johnson,Orchid Biotech,emily.johnson@orchidbiotech.example,,,https://orchidbiotech.example,18 Kendall Square,Cambridge,MA,02142,USA
+L021,Emily,Jonson,Orchid Biotech Inc,ejonson@orchidbiotech.example,,,orchidbiotech.example,18 Kendall Sq,Cambridge,MA,02142,USA
+L022,Katherine,Moore,Lumen Health,kmoore@lumenhealth.example,,,https://lumenhealth.example,200 Congress Avenue,Austin,TX,78701,USA
+L023,Catherine,Moore,Lumen Health,catherine.moore@lumenhealth.example,,,lumenhealth.example,200 Congress Ave,Austin,TX,78701,USA
+L024,Alex,Turner,Granite Insurance,alex.turner@graniteinsurance.example,,,https://graniteinsurance.example,1 Financial Plaza,Hartford,CT,06103,USA
+L025,Alexander,Turner,Granite Insurance Co,aturner@graniteinsurance.example,,,graniteinsurance.example,1 Financial Plz,Hartford,CT,06103,USA
+L026,T.,Whitaker,Pioneer Textiles,t.whitaker@pioneertextiles.example,,,https://pioneertextiles.example,5 Mill Road,Greenville,SC,29601,USA
+L027,Thomas,Whitaker,Pioneer Textiles Ltd,thomas.whitaker@pioneertextiles.example,,,pioneertextiles.example,5 Mill Rd,Greenville,SC,29601,USA
+L028,Robert,Brown,Summit Realty,robert.brown@summitrealty.example,+1 720-555-0190,,https://summitrealty.example,1700 Lincoln Street,Denver,CO,80203,USA
+L029,Bob,Brown,Summit Realty LLC,bbrown@summitrealty.example,720-555-0190,,summitrealty.example,1700 Lincoln St,Denver,CO,80203,USA
+L030,Elizabeth,Warren,Crescent Bank,elizabeth.warren@crescentbank.example,,,https://crescentbank.example,60 State Street,Boston,MA,02109,USA
+L031,Liz,Warren,Crescent Bank,lwarren@crescentbank.example,,,crescentbank.example,60 State St,Boston,MA,02109,USA
+L032,John,Smith,Acme Hardware,john.smith@acmehardware.example,+1 503-555-0101,,acmehardware.example,12 Oak Street,Portland,OR,97201,USA
+L033,John,Smith,Zenith Pharma,jsmith@zenithpharma.example,+1 713-555-0182,,zenithpharma.example,900 Main Street,Houston,TX,77002,USA
+L034,John,Smith,Blue Harbor Bank,john.smith@blueharborbank.example,+1 904-555-0143,,blueharborbank.example,55 Bay Street,Jacksonville,FL,32202,USA
+L035,John,Smith,Acme Hardware,john.smith2@acmehardware.example,+1 503-555-0150,,acmehardware.example,12 Oak Street,Portland,OR,97201,USA
+L036,Maria,Garcia,Sunrise Bakery,maria.garcia@sunrisebakery.example,+1 213-555-0107,,sunrisebakery.example,300 Spring Street,Los Angeles,CA,90013,USA
+L037,Maria,Garcia,Coastal Realty,mgarcia@coastalrealty.example,+1 619-555-0119,,coastalrealty.example,88 Harbor Drive,San Diego,CA,92101,USA
+L038,Maria,Garcia,Mesa Clinic,maria.garcia@mesaclinic.example,+1 602-555-0128,,mesaclinic.example,14 Camelback Road,Phoenix,AZ,85016,USA
+L039,Wei,Zhang,Jade Imports,wei.zhang@jadeimports.example,+1 408-555-0136,,jadeimports.example,600 Almaden Boulevard,San Jose,CA,95110,USA
+L040,Wei,Zhang,Pacific Robotics,wzhang@pacificrobotics.example,+1 650-555-0147,,pacificrobotics.example,2 Shoreline Drive,Mountain View,CA,94043,USA
+L041,Rahul,Verma,Indus Textiles,rahul.verma@industextiles.example,+91 90000 33002,,industextiles.example,14 Nehru Place,New Delhi,Delhi,110019,India
+L042,Rahul,Verma,Kaveri Software,rahul.verma@kaverisoft.example,+91 90000 44003,,kaverisoft.example,8 MG Road,Bengaluru,Karnataka,560001,India
+L043,Anita,Rao,Harbor Logistics,anita.rao@harborlogistics.example,+1 305-555-0200,,harborlogistics.example,2 Port Boulevard,Miami,FL,33132,USA
+L044,Sunita,Rao,Harbor Logistics,sunita.rao@harborlogistics.example,+1 305-555-0200,,harborlogistics.example,2 Port Boulevard,Miami,FL,33132,USA
+L045,Helen,Park,Harbor Logistics,sales@harborlogistics.example,+1 305-555-0201,,harborlogistics.example,2 Port Boulevard,Miami,FL,33132,USA
+L046,Greg,Lowell,Harbor Logistics,sales@harborlogistics.example,+1 305-555-0202,,harborlogistics.example,2 Port Boulevard,Miami,FL,33132,USA
+L047,Tom,Becker,Becker & Sons,tom@beckerandsons.example,+1 414-555-0170,,beckerandsons.example,9 Mill Street,Milwaukee,WI,53202,USA
+L048,Nina,Becker,Becker & Sons,nina@beckerandsons.example,+1 414-555-0170,,beckerandsons.example,9 Mill Street,Milwaukee,WI,53202,USA
+L049,Chris,Evans,Nova Fitness,chris.evans@novafitness.example,+1 801-555-0161,,novafitness.example,40 State Street,Salt Lake City,UT,84111,USA
+L050,Chris,Evans,Riverbend Auto,cevans@riverbendauto.example,+1 801-555-0161,,riverbendauto.example,700 Main Street,Ogden,UT,84401,USA
+L051,Laura,Chen,Orion Media,laura.chen@orionmedia.example,+1 646-555-0119,,orionmedia.example,1 Media Way,New York,NY,10001,USA
+L052,Laura,Whitfield,Orion Media,laura.chen@orionmedia.example,+1 646-555-0119,,orionmedia.example,1 Media Way,New York,NY,10001,USA
+L053,Karim,Nasser,Atlas Consulting,karim.nasser@atlasconsulting.example,+1 773-555-0190,+1 773-555-0191,atlasconsulting.example,200 LaSalle Street,Chicago,IL,60604,USA
+L054,Karim,Nasser,Meridian Partners,knasser@meridianpartners.example,+1 773-555-0191,,meridianpartners.example,10 Wacker Drive,Chicago,IL,60606,USA
+L055,Olivia,Reed,Kestrel Labs,olivia.reed@kestrellabs.example,+1 617-555-0155,,kestrellabs.example,1 Broadway,Cambridge,MA,02142,USA
+L056,Olivia,Reed,Kestrel Labs,olivia.reed@kestrellabs.example,+1 617-555-0199,,kestrellabs.example,1 Broadway,Cambridge,MA,02142,USA
+L057,Ravi,Kumar,Zephyr Tech,ravi.kumar@zephyrtech.example,+91 90000 11234,,zephyrtech.example,3 Brigade Road,Bengaluru,Karnataka,560001,India
+L058,Ravi,Kumar,Zephyr Technologies,ravi.kumer@zephyrtech.example,9000011234,,zephyrtech.example,3 Brigade Rd,Bengaluru,KA,560001,IN
+L059,Grace,Lee,Fable Studios,grace.lee@fablestudios.example,+1 323-555-0111,,fablestudios.example,5 Sunset Boulevard,Los Angeles,CA,90028,USA
+L060,Grace,Lee,,grace.lee@fablestudios.example,,,,,,,,
+L061,Hassan,Ali,Quill Publishing,hassan.ali@quillpublishing.example,+1 212-555-0123,,quillpublishing.example,70 Broad Street,New York,NY,10004,USA
+L062,Hassan,Ali,Quill Publishing,,,,,,,,,
+L063,Nora,Quinn,Tidewater Law,nora.quinn@tidewaterlaw.example,+1 757-555-0182,,tidewaterlaw.example,1 Main Street,Norfolk,VA,23510,USA
+L064,,Quinn,Tidewater Law,,+1 757-555-0182,,,,,,,
+L065,Peter,Hall,Cobalt Mining,,,,,,,,,
+L066,Peter,Hall,Ember Foods,,,,,,,,,
+L067,Fatima,Khan,Saffron Foods,fatima.khan@saffronfoods.example,9000033111,,saffronfoods.example,5 Lavelle Road,Bengaluru,Karnataka,560001,
+L068,Fatima,Khan,Saffron Foods,fatima.khan@saffronfoods.example,+91 90000 33111,,saffronfoods.example,5 Lavelle Rd,Bengaluru,KA,560001,IN
+L069,Ethan,Brooks,Helix Robotics,ethan.brooks@helixrobotics.example,+1 628-555-0142,,helixrobotics.example,400 Brannan Street,San Francisco,CA,94107,USA
+L070,Sofia,Rossi,Via Roma Imports,sofia.rossi@viaromaimports.example,+1 718-555-0175,,viaromaimports.example,23 Mulberry Street,New York,NY,10013,USA
+L071,Kenji,Tanaka,Sakura Systems,kenji.tanaka@sakurasystems.example,+1 425-555-0166,,sakurasystems.example,11 Lake Washington Boulevard,Bellevue,WA,98004,USA
+L072,Amara,Okafor,Baobab Capital,amara.okafor@baobabcapital.example,+1 404-555-0138,,baobabcapital.example,3 Peachtree Street,Atlanta,GA,30303,USA
+L073,Lars,Nilsson,Fjord Energy,lars.nilsson@fjordenergy.example,+1 612-555-0152,,fjordenergy.example,81 Nicollet Mall,Minneapolis,MN,55402,USA
+L074,Isabella,Costa,Verde Foods,isabella.costa@verdefoods.example,+1 786-555-0113,,verdefoods.example,17 Collins Avenue,Miami Beach,FL,33139,USA
+L075,Hugo,Martin,Bleu Cafe,hugo.martin@bleucafe.example,+1 504-555-0129,,bleucafe.example,66 Royal Street,New Orleans,LA,70130,USA
+L076,Zara,Ahmed,Halo Pharma,zara.ahmed@halopharma.example,+1 267-555-0184,,halopharma.example,19 Market Street,Philadelphia,PA,19106,USA
+L077,Noah,Patel,Gujarat Textiles,noah.patel@gujarattextiles.example,+91 90000 55007,,gujarattextiles.example,31 Ashram Road,Ahmedabad,Gujarat,380009,India
+L078,Mei,Lin,Lotus Tech,mei.lin@lotustech.example,+1 408-555-0199,,lotustech.example,950 Stevens Creek Boulevard,San Jose,CA,95129,USA
+L079,Diego,Torres,Andes Mining,diego.torres@andesmining.example,+1 720-555-0108,,andesmining.example,900 Grant Street,Denver,CO,80203,USA
+L080,Aisha,Khan,Orbit Media,aisha.khan@orbitmedia.example,+1 469-555-0176,,orbitmedia.example,7 Elm Street,Dallas,TX,75201,USA

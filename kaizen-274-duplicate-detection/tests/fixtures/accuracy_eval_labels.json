@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "purpose": "Hand-authored ground truth for tests/fixtures/accuracy_eval_leads.csv. Two records are a genuine duplicate if and only if they share an entity ID. Entities were assigned when the records were written, before any engine was run, and must never be derived from engine output.",
+  "synthetic": true,
+  "categories": {
+    "exact_duplicates": "Genuine duplicates that are identical or nearly identical.",
+    "formatting_differences": "Genuine duplicates that differ only in case, whitespace, punctuation, accents, phone/website/company/address formatting.",
+    "fuzzy_name_variants": "Genuine duplicates whose names are spelled differently (typos, initials, short forms, nicknames), some with no shared email or phone.",
+    "common_name_collisions": "Different people who share a name, a phone number, a company mailbox or an address. None are duplicates.",
+    "conflicting_identity": "Genuine duplicates whose identity details conflict (changed surname, job change, second phone, email typo).",
+    "incomplete_records": "Pairs where one or both records have little data; includes genuine duplicates and non-duplicates.",
+    "unrelated_records": "Distinct people used as background noise. None are duplicates."
+  },
+  "entity_notes": {
+    "E09": "Jonathan/Jon Smith: same email, name short form.",
+    "E10": "Emily Johnson/Jonson: surname typo, different emails, no phone; only evidence is a similar name and shared company/address.",
+    "E11": "Katherine/Catherine Moore: spelling variant, different emails, no phone.",
+    "E12": "Alex/Alexander Turner: short form, different emails, no phone.",
+    "E13": "T./Thomas Whitaker: initial, different emails, no phone.",
+    "E14": "Robert/Bob Brown: nickname, different emails, same phone.",
+    "E15": "Elizabeth/Liz Warren: nickname, different emails, no phone; nothing links the two records except company and address.",
+    "E16": "One of two different people named John Smith who work at the same company and address.",
+    "E19": "A different person from E16 with the same name, company and address (distinct email and phone).",
+    "E27": "Anita Rao: shares the company switchboard phone with E28; different person.",
+    "E28": "Sunita Rao: shares the company switchboard phone with E27; different person.",
+    "E29": "Helen Park: uses the shared sales@ mailbox, as does E30; different person.",
+    "E30": "Greg Lowell: uses the shared sales@ mailbox, as does E29; different person.",
+    "E31": "Tom Becker: shares a phone with E32; different person.",
+    "E32": "Nina Becker: shares a phone with E31; different person.",
+    "E33": "Chris Evans at Nova Fitness: a different person from E34.",
+    "E34": "Chris Evans at Riverbend Auto: holds a phone number previously used by E33; different person.",
+    "E35": "Laura Chen/Whitfield: changed surname; same email and phone.",
+    "E36": "Karim Nasser: changed employer; shares the mobile number only.",
+    "E37": "Olivia Reed: same email, different phone numbers.",
+    "E38": "Ravi Kumar: email typo, same phone.",
+    "E39": "Grace Lee: second record has only a name and email.",
+    "E40": "Hassan Ali: second record has only a name and company.",
+    "E41": "Nora Quinn: second record has no first name; same phone.",
+    "E42": "Peter Hall at Cobalt Mining: a different person from E43.",
+    "E43": "Peter Hall at Ember Foods: a different person from E42.",
+    "E44": "Fatima Khan: one phone is national format with no country on the record."
+  },
+  "clusters": [
+    {
+      "id": "S01", "category": "exact_duplicates",
+      "records": [
+        {"id": "L001", "entity": "E01"}, {"id": "L002", "entity": "E01"},
+        {"id": "L003", "entity": "E02"}, {"id": "L004", "entity": "E02"}, {"id": "L005", "entity": "E02"}
+      ]
+    },
+    {
+      "id": "S02", "category": "formatting_differences",
+      "records": [
+        {"id": "L006", "entity": "E03"}, {"id": "L007", "entity": "E03"},
+        {"id": "L008", "entity": "E04"}, {"id": "L009", "entity": "E04"},
+        {"id": "L010", "entity": "E05"}, {"id": "L011", "entity": "E05"},
+        {"id": "L012", "entity": "E06"}, {"id": "L013", "entity": "E06"},
+        {"id": "L014", "entity": "E07"}, {"id": "L015", "entity": "E07"},
+        {"id": "L016", "entity": "E08"}, {"id": "L017", "entity": "E08"}
+      ]
+    },
+    {
+      "id": "S03", "category": "fuzzy_name_variants",
+      "records": [
+        {"id": "L018", "entity": "E09"}, {"id": "L019", "entity": "E09"},
+        {"id": "L020", "entity": "E10"}, {"id": "L021", "entity": "E10"},
+        {"id": "L022", "entity": "E11"}, {"id": "L023", "entity": "E11"},
+        {"id": "L024", "entity": "E12"}, {"id": "L025", "entity": "E12"},
+        {"id": "L026", "entity": "E13"}, {"id": "L027", "entity": "E13"},
+        {"id": "L028", "entity": "E14"}, {"id": "L029", "entity": "E14"},
+        {"id": "L030", "entity": "E15"}, {"id": "L031", "entity": "E15"}
+      ]
+    },
+    {
+      "id": "S04", "category": "common_name_collisions",
+      "records": [
+        {"id": "L032", "entity": "E16"}, {"id": "L033", "entity": "E17"},
+        {"id": "L034", "entity": "E18"}, {"id": "L035", "entity": "E19"},
+        {"id": "L036", "entity": "E20"}, {"id": "L037", "entity": "E21"},
+        {"id": "L038", "entity": "E22"}, {"id": "L039", "entity": "E23"},
+        {"id": "L040", "entity": "E24"}, {"id": "L041", "entity": "E25"},
+        {"id": "L042", "entity": "E26"}, {"id": "L043", "entity": "E27"},
+        {"id": "L044", "entity": "E28"}, {"id": "L045", "entity": "E29"},
+        {"id": "L046", "entity": "E30"}, {"id": "L047", "entity": "E31"},
+        {"id": "L048", "entity": "E32"}, {"id": "L049", "entity": "E33"},
+        {"id": "L050", "entity": "E34"}
+      ]
+    },
+    {
+      "id": "S05", "category": "conflicting_identity",
+      "records": [
+        {"id": "L051", "entity": "E35"}, {"id": "L052", "entity": "E35"},
+        {"id": "L053", "entity": "E36"}, {"id": "L054", "entity": "E36"},
+        {"id": "L055", "entity": "E37"}, {"id": "L056", "entity": "E37"},
+        {"id": "L057", "entity": "E38"}, {"id": "L058", "entity": "E38"}
+      ]
+    },
+    {
+      "id": "S06", "category": "incomplete_records",
+      "records": [
+        {"id": "L059", "entity": "E39"}, {"id": "L060", "entity": "E39"},
+        {"id": "L061", "entity": "E40"}, {"id": "L062", "entity": "E40"},
+        {"id": "L063", "entity": "E41"}, {"id": "L064", "entity": "E41"},
+        {"id": "L065", "entity": "E42"}, {"id": "L066", "entity": "E43"},
+        {"id": "L067", "entity": "E44"}, {"id": "L068", "entity": "E44"}
+      ]
+    },
+    {
+      "id": "S07", "category": "unrelated_records",
+      "records": [
+        {"id": "L069", "entity": "E45"}, {"id": "L070", "entity": "E46"},
+        {"id": "L071", "entity": "E47"}, {"id": "L072", "entity": "E48"},
+        {"id": "L073", "entity": "E49"}, {"id": "L074", "entity": "E50"},
+        {"id": "L075", "entity": "E51"}, {"id": "L076", "entity": "E52"},
+        {"id": "L077", "entity": "E53"}, {"id": "L078", "entity": "E54"},
+        {"id": "L079", "entity": "E55"}, {"id": "L080", "entity": "E56"}
+      ]
+    }
+  ]
+}

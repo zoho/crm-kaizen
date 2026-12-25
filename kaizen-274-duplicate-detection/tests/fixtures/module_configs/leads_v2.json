@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "module": {
+    "api_name": "Leads",
+    "label": "synthetic_leads",
+    "record_id_field": null,
+    "csv_row_id_prefix": "r"
+  },
+  "roles": {
+    "name": {
+      "type": "person_name",
+      "weight": 30,
+      "given": ["First_Name"],
+      "family": ["Last_Name"],
+      "fuzzy": {"enabled": true, "threshold": 0.9, "parts": ["full"]}
+    },
+    "email": {"type": "email", "weight": 30, "fields": ["Email"]},
+    "phone": {"type": "phone", "weight": 30, "fields": ["Phone", "Mobile"]},
+    "company": {"type": "organisation_name", "weight": 3, "fields": ["Company"]},
+    "website": {"type": "website", "weight": 2, "fields": ["Website"]},
+    "address": {
+      "type": "address",
+      "weight": 5,
+      "components": {
+        "street": ["Street"],
+        "city": ["City"],
+        "state": ["State"],
+        "postal_code": ["Zip_Code"],
+        "country": ["Country"]
+      }
+    }
+  },
+  "phone_region": {
+    "mode": "country_field",
+    "field_role": "address.country",
+    "country_to_region": {
+      "US": "US",
+      "USA": "US",
+      "United States": "US",
+      "United States of America": "US",
+      "IN": "IN",
+      "IND": "IN",
+      "India": "IN"
+    }
+  }
+}

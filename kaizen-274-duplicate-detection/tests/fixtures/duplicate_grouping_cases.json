@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "purpose": "Synthetic Phase 6 grouping expectations; pair results are inputs, not CRM data.",
+  "scenarios": [
+    {
+      "id": "two_exact_records",
+      "records": ["A", "B"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 99.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "name", "phone"],
+          "unresolved_personal_conflicts": []
+        }
+      ],
+      "expected_groups": [["A", "B"]],
+      "expected_review_required_pairs": [],
+      "expected_review_links": [],
+      "expected_unassigned_records": []
+    },
+    {
+      "id": "three_records_all_pairs_supported",
+      "records": ["A", "B", "C"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 96.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "name", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["A", "C"],
+          "classification": "PROBABLE_DUPLICATE",
+          "score": 82.0,
+          "evidence_coverage": 80.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["name", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["B", "C"],
+          "classification": "PROBABLE_DUPLICATE",
+          "score": 78.0,
+          "evidence_coverage": 75.0,
+          "exact_identity_roles": ["email"],
+          "positive_identity_roles": ["email", "name"],
+          "unresolved_personal_conflicts": []
+        }
+      ],
+      "expected_groups": [["A", "B", "C"]],
+      "expected_review_required_pairs": [["A", "C"], ["B", "C"]],
+      "expected_review_links": [],
+      "expected_unassigned_records": []
+    },
+    {
+      "id": "transitive_chain_blocked_by_conflict",
+      "records": ["A", "B", "C"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 99.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["B", "C"],
+          "classification": "PROBABLE_DUPLICATE",
+          "score": 76.0,
+          "evidence_coverage": 70.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["name", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["A", "C"],
+          "classification": "POSSIBLE_DUPLICATE",
+          "score": 61.0,
+          "evidence_coverage": 85.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["phone"],
+          "unresolved_personal_conflicts": ["email"]
+        }
+      ],
+      "expected_groups": [["A", "B"]],
+      "expected_review_required_pairs": [["B", "C"], ["A", "C"]],
+      "expected_review_links": [["B", "C"], ["A", "C"]],
+      "expected_unassigned_records": ["C"]
+    },
+    {
+      "id": "possible_pair_remains_review_link",
+      "records": ["A", "B"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "POSSIBLE_DUPLICATE",
+          "score": 65.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["name", "phone"],
+          "unresolved_personal_conflicts": ["email"]
+        }
+      ],
+      "expected_groups": [],
+      "expected_review_required_pairs": [["A", "B"]],
+      "expected_review_links": [["A", "B"]],
+      "expected_unassigned_records": ["A", "B"]
+    },
+    {
+      "id": "conflicting_evidence_keeps_groups_separate",
+      "records": ["A", "B", "C", "D"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 98.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["C", "D"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 97.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["B", "C"],
+          "classification": "POSSIBLE_DUPLICATE",
+          "score": 58.0,
+          "evidence_coverage": 80.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["phone"],
+          "unresolved_personal_conflicts": ["email"]
+        }
+      ],
+      "expected_groups": [["A", "B"], ["C", "D"]],
+      "expected_review_required_pairs": [["B", "C"]],
+      "expected_review_links": [["B", "C"]],
+      "expected_unassigned_records": []
+    },
+    {
+      "id": "record_in_multiple_conflicting_relationships",
+      "records": ["A", "B", "C", "D"],
+      "pair_results": [
+        {
+          "pair": ["A", "B"],
+          "classification": "EXACT_DUPLICATE",
+          "score": 99.0,
+          "evidence_coverage": 100.0,
+          "exact_identity_roles": ["email", "phone"],
+          "positive_identity_roles": ["email", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["B", "C"],
+          "classification": "PROBABLE_DUPLICATE",
+          "score": 78.0,
+          "evidence_coverage": 70.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["name", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["B", "D"],
+          "classification": "PROBABLE_DUPLICATE",
+          "score": 75.0,
+          "evidence_coverage": 70.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["name", "phone"],
+          "unresolved_personal_conflicts": []
+        },
+        {
+          "pair": ["C", "D"],
+          "classification": "POSSIBLE_DUPLICATE",
+          "score": 54.0,
+          "evidence_coverage": 80.0,
+          "exact_identity_roles": ["phone"],
+          "positive_identity_roles": ["phone"],
+          "unresolved_personal_conflicts": ["email", "name.full"]
+        }
+      ],
+      "expected_groups": [["A", "B"]],
+      "expected_review_required_pairs": [["B", "C"], ["B", "D"], ["C", "D"]],
+      "expected_review_links": [["B", "C"], ["B", "D"], ["C", "D"]],
+      "expected_unassigned_records": ["C", "D"],
+      "records_with_multiple_unresolved_relationships": ["B"]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache and packaging
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.eggs/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.cursor/
+.zcode/
+
+# CRM data exports and local snapshots (all CSV, TSV, spreadsheet files)
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.zip
+*.tar.gz
+# Exception: test fixtures are tracked in git
+!tests/fixtures/**/*.csv
+!sample_data/mock_crm/**/*.csv
+
+# CRM snapshots, MCP evidence, merge data (all JSON responses and evidence)
+organization*.json
+record_reads*.json
+leads_fields*.json
+field_metadata*.json
+related_records*.json
+related_responses*.json
+*snapshot*.json
+*evidence*.json
+*report*.json
+*approval*.json
+merge_request*.json
+*.jsonl
+# Exception: test fixtures and fixtures are tracked in git
+!tests/fixtures/**/*.json
+!sample_data/mock_crm/**/*.json
+
+# Personal and local configuration (keep example/template files, exclude local copies)
+config*.json
+!/config.example.json
+!/config.template.json
+*.local.json
+*_local.json
+zoho_dc*.json
+
+# Credentials, tokens and secrets (NEVER commit these)
+.env
+.env.*
+*.env
+*.token
+*token*.json
+*credentials*
+*secret*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+mcp.json
+mcp_config*.json
+.mcp.json
+
+# Local output directories
+output/
+outputs/
+tmp/
+logs/
+*.log
+*.tmp
+
+# Private directories
+**/private/
+**/evidence/
+/reviews/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc generated files
+.coverage
+htmlcov/
+.pytest_cache/

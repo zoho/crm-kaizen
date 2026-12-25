@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "purpose": "Characterisation of the CURRENT engine on the labelled synthetic dataset (default thresholds, unchanged config.example.json). It records behaviour; it is not a quality target. If the engine changes, review the differences and update this file deliberately.",
+  "dataset": {"entities": 56, "records": 80, "total_pairs": 3160, "true_duplicate_pairs": 25},
+  "thresholds": {
+    "exact_coverage": 80.0, "exact_min_identity_roles": 2, "exact_score": 90.0,
+    "minimum_coverage": 30.0, "probable_coverage": 60.0, "probable_score": 70.0
+  },
+  "candidate_generation": {
+    "candidate_generation_recall": 0.92, "candidate_pairs": 39, "candidate_precision": 0.5897,
+    "pair_reduction": 0.9877, "total_pairs": 3160, "true_duplicate_pairs": 25,
+    "true_duplicates_found": 23, "true_duplicates_missed": 2
+  },
+  "metrics": {
+    "exact_and_probable": {"true_positives": 14, "false_positives": 0, "false_negatives": 11, "true_negatives": 3135, "precision": 1.0, "recall": 0.56, "f1": 0.7179},
+    "exact_only": {"true_positives": 11, "false_positives": 0, "false_negatives": 14, "true_negatives": 3135, "precision": 1.0, "recall": 0.44, "f1": 0.6111},
+    "review_inclusive": {"true_positives": 23, "false_positives": 16, "false_negatives": 2, "true_negatives": 3119, "precision": 0.5897, "recall": 0.92, "f1": 0.7187}
+  },
+  "by_classification": {
+    "EXACT_DUPLICATE": {"pairs": 11, "true_duplicates": 11, "non_duplicates": 0},
+    "PROBABLE_DUPLICATE": {"pairs": 3, "true_duplicates": 3, "non_duplicates": 0},
+    "POSSIBLE_DUPLICATE": {"pairs": 25, "true_duplicates": 9, "non_duplicates": 16},
+    "INSUFFICIENT_EVIDENCE": {"pairs": 0, "true_duplicates": 0, "non_duplicates": 0},
+    "NOT_CANDIDATE": {"pairs": 3121, "true_duplicates": 2, "non_duplicates": 3119}
+  },
+  "missed_duplicates_at_exact_and_probable": [
+    ["L020", "L021", "POSSIBLE_DUPLICATE"], ["L022", "L023", "NOT_CANDIDATE"],
+    ["L024", "L025", "POSSIBLE_DUPLICATE"], ["L026", "L027", "POSSIBLE_DUPLICATE"],
+    ["L028", "L029", "POSSIBLE_DUPLICATE"], ["L030", "L031", "NOT_CANDIDATE"],
+    ["L051", "L052", "POSSIBLE_DUPLICATE"], ["L053", "L054", "POSSIBLE_DUPLICATE"],
+    ["L057", "L058", "POSSIBLE_DUPLICATE"], ["L061", "L062", "POSSIBLE_DUPLICATE"],
+    ["L063", "L064", "POSSIBLE_DUPLICATE"]
+  ],
+  "false_positives_at_exact_and_probable": [],
+  "possible_duplicate_false_positives": [
+    ["L032", "L033", "POSSIBLE_DUPLICATE"], ["L032", "L034", "POSSIBLE_DUPLICATE"],
+    ["L032", "L035", "POSSIBLE_DUPLICATE"], ["L033", "L034", "POSSIBLE_DUPLICATE"],
+    ["L033", "L035", "POSSIBLE_DUPLICATE"], ["L034", "L035", "POSSIBLE_DUPLICATE"],
+    ["L036", "L037", "POSSIBLE_DUPLICATE"], ["L036", "L038", "POSSIBLE_DUPLICATE"],
+    ["L037", "L038", "POSSIBLE_DUPLICATE"], ["L039", "L040", "POSSIBLE_DUPLICATE"],
+    ["L041", "L042", "POSSIBLE_DUPLICATE"], ["L043", "L044", "POSSIBLE_DUPLICATE"],
+    ["L045", "L046", "POSSIBLE_DUPLICATE"], ["L047", "L048", "POSSIBLE_DUPLICATE"],
+    ["L049", "L050", "POSSIBLE_DUPLICATE"], ["L065", "L066", "POSSIBLE_DUPLICATE"]
+  ],
+  "fuzzy": {
+    "candidate_pairs_with_fuzzy": 39,
+    "candidate_pairs_without_fuzzy": 36,
+    "candidates_added_by_fuzzy": [
+      ["L020", "L021", "POSSIBLE_DUPLICATE"], ["L024", "L025", "POSSIBLE_DUPLICATE"],
+      ["L026", "L027", "POSSIBLE_DUPLICATE"]
+    ],
+    "classification_changed_by_fuzzy": [
+      ["L018", "L019", "POSSIBLE_DUPLICATE", "EXACT_DUPLICATE"]
+    ],
+    "pairs_with_fuzzy_identity_evidence": 4,
+    "fuzzy_evidence_non_duplicates": 0,
+    "metrics_without_fuzzy": {
+      "exact_and_probable": {"true_positives": 13, "false_positives": 0, "false_negatives": 12, "precision": 1.0, "recall": 0.52, "f1": 0.6842},
+      "exact_only": {"true_positives": 10, "false_positives": 0, "false_negatives": 15, "precision": 1.0, "recall": 0.4, "f1": 0.5714},
+      "review_inclusive": {"true_positives": 20, "false_positives": 16, "false_negatives": 5, "precision": 0.5556, "recall": 0.8, "f1": 0.6558}
+    }
+  },
+  "grouping": {
+    "group_count": 12,
+    "pure_group_count": 12,
+    "impure_groups": [],
+    "entities_fully_grouped": ["E01", "E02", "E03", "E04", "E05", "E06", "E07", "E08", "E09", "E37", "E39", "E44"],
+    "entities_not_grouped_at_all": ["E10", "E11", "E12", "E13", "E14", "E15", "E35", "E36", "E38", "E40", "E41"],
+    "entities_partially_grouped": []
+  }
+}

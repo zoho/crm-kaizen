@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "module": {"api_name": "Accounts", "label": "synthetic_accounts", "record_id_field": "id"},
+  "roles": {
+    "organisation": {
+      "type": "organisation_name",
+      "weight": 40,
+      "fields": ["Account_Name"],
+      "exact_candidate": true,
+      "identity": false
+    },
+    "website": {"type": "website", "weight": 20, "fields": ["Website"]},
+    "phone": {"type": "phone", "weight": 15, "fields": ["Phone"]},
+    "tax_id": {"type": "identifier", "weight": 20, "fields": ["Tax_Registration__c"]},
+    "billing_address": {
+      "type": "address",
+      "weight": 5,
+      "components": {"city": ["Billing_City"], "country": ["Billing_Country"]}
+    }
+  },
+  "phone_region": {"mode": "fixed", "region": "IN"}
+}
